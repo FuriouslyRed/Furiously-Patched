@@ -10,17 +10,16 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.template"
+group = "app.furiouslypatched"
 
 patches {
-    // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
-        description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
-        contact = "na"
-        website = "na"
+        name = "Furiously Patched"
+        description = "Patches for apps I use, for use with Morphe."
+        source = "https://github.com/FuriouslyRed/Furiously-Patched"
+        author = "FuriouslyRed"
+        contact = "https://github.com/FuriouslyRed"
+        website = "https://github.com/FuriouslyRed/Furiously-Patched"
         license = "GPLv3"
     }
 }

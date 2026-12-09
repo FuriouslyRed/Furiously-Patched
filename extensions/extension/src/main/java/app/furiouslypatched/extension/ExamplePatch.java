@@ -1,4 +1,4 @@
-package app.template.extension;
+package app.furiouslypatched.extension;
 
 @SuppressWarnings("unused")
 public class ExamplePatch {
